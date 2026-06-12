@@ -1,0 +1,50 @@
+@import url(reset.css);
+@import url(header.css);
+@import url(footer.css);
+
+main{
+  width: 100%;
+}
+.banner{
+  width: 100%;
+  min-width: 1300px;
+  height: 320px;
+  background-color: #f6f6f6;
+  padding-top: 80px;
+  color: #191919;
+  text-align: center;
+}
+.banner h1{
+  font-size: 36px;
+  font-weight: normal;
+  line-height:1;
+  margin-bottom: 40px;
+}
+.banner p{
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+.contents{
+  width: 100%;
+}
+.contents > .inner{
+  display: flex;
+  flex-wrap: wrap;
+}
+.contents .box{
+  width: 325px;
+  height: 280px;
+  position: relative;
+}
+.box .eye{
+  position: absolute;
+  inset: 0;
+  background: rgba(16, 201, 195, 0.6) url(../img/eye.png) no-repeat center;
+  transition:.5s;
+  opacity: 0;
+  cursor: pointer;
+}
+.box:hover .eye{
+  opacity: 1;
+}
